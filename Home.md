@@ -1,4 +1,3 @@
-# Introduction
 _What's Science all about?_
 
 Do you have an old project? Maybe a project that you think can be improved?
