@@ -10,8 +10,6 @@ Until you're happy that your new code is functioning as it should be, Scientist 
 Let's imagine that we have the following snippet of code in our website.
 
 ```php
-<?php
-
 $template = 'Welcome to the site, <name>!';
 
 $name = 'Dayle';
@@ -24,8 +22,6 @@ What a lovely greeting app! Except.. well. It could be better, couldn't it? I wo
 Why don't we create an experiment to find out? Let's extract our code into two callbacks to prepare it for our Scientist.
 
 ```php
-<?php
-
 /**
  * We'll create a control callable. This will contain
  * the code that we know and trust.
@@ -47,8 +43,6 @@ Wrapping our existing code in a closure is a great way of making a callback that
 We've created two callables. One contains our old code, and the other contains our new `preg_replace()` powered code. We've got the makings of a fine experiment, so let's set up the laboratory and do some science.
 
 ```php
-<?php
-
 /**
  * First we need to create a new Laboratory instance.
  * Here's where we're going to be doing our science.
@@ -76,8 +70,6 @@ There's a few things happening here. Let's step through them slowly.
 On line seven we're created a brand new Laboratory instance.
 
 ```php
-<?php
-
 $lab = new \Scientist\Laboratory;
 ```
 
@@ -90,8 +82,6 @@ We could provide as many alternate trials as we like, but for simplicity sake, I
 Finally, we `run()` the experiment.
 
 ```php
-<?php
-
 echo $experiment->run($template, $name);
 ```
 
